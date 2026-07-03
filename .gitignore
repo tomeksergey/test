@@ -1,0 +1,2 @@
+# Ignore all JS files in the index folder
+index/*.js
